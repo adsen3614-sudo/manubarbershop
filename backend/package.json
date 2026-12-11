@@ -1,0 +1,14 @@
+{
+  "name": "manubarbershop-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js para reservas de ManuBarbershop (compatible con Render)",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

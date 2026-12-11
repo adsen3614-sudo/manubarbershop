@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: manubarbershop-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: FRONTEND_URL
+        value: "*"
+      - key: WHATSAPP_NUMBER
+        value: "584163596609"
